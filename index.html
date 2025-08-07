@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Start Your Café Journey</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFFDF9;
+      color: #1F2937;
+    }
+    header {
+      background: #8B5CF6;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .cta-button {
+      background: #FF6B00;
+      color: white;
+      padding: 15px 30px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .cta-button:hover {
+      background: #e05d00;
+    }
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .feature-box {
+      background: #F3F4F6;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .price-box {
+      background: #00B894;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px auto;
+      max-width: 400px;
+    }
+    footer {
+      background: #8B5CF6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer a {
+      color: #FFF;
+      text-decoration: underline;
+    }
+    .sticky-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #FF6B00;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 999;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    #formPopup {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+    #formPopup input {
+      display: block;
+      margin: 10px 0;
+      padding: 10px;
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    #formPopup button {
+      background: #8B5CF6;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    #formPopup .close-btn {
+      background: #FF6B00;
+      float: right;
+      margin-top: -10px;
+      margin-right: -10px;
+    }
+    .image-section {
+      text-align: center;
+      padding: 20px;
+    }
+    .image-section img {
+      max-width: 90%;
+      height: auto;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Start Your Café Journey</h1>
+    <p>12 Modules • 90+ Lessons • Templates • Proven Roadmap</p>
+    <button class="cta-button" onclick="document.getElementById('formPopup').style.display='block'">Buy Now for ₹299</button>
+    <p style="margin-top: 10px; font-size: 0.9rem;">Only 100 Copies at ₹299 — Then ₹999</p>
+  </header>
+
+  <div class="image-section">
+    <img src="cd2ed25b-17f1-4b7c-84de-5f2972a01f9f.png" alt="Cafe Business Presentation">
+    <img src="Untitled design.png" alt="Cafe Illustration Graphic">
+  </div>
+
+  <section class="section">
+    <h2>What You'll Learn</h2>
+    <div class="features">
+      <div class="feature-box">✅ Location, Licensing & Budget Planning</div>
+      <div class="feature-box">✅ Menu Design & Kitchen Setup</div>
+      <div class="feature-box">✅ Hiring, Staff Planning & ROI Models</div>
+      <div class="feature-box">✅ Swiggy/Zomato & Marketing</div>
+      <div class="feature-box">✅ Launch Checklist + Bonus Templates</div>
+    </div>
+  </section>
+
+  <section class="section" style="background-color: #F3F4F6;">
+    <h2>Bonuses You’ll Get</h2>
+    <div class="features">
+      <div class="feature-box">🎁 Editable Menu & Budget Sheets</div>
+      <div class="feature-box">🎁 Staff Hiring Format & Planner</div>
+      <div class="feature-box">🎁 Free Masterclass Video</div>
+      <div class="feature-box">🎁 WhatsApp Support Group Access</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Pricing</h2>
+    <div class="price-box">
+      <p style="font-size: 1.5rem; margin: 0;">Launch Price: ₹299</p>
+      <p style="margin: 5px 0 10px;">Only for first 100 buyers</p>
+      <p style="margin: 0; font-size: 1rem; opacity: 0.8;">Regular Price: ₹999</p>
+    </div>
+    <button class="cta-button" onclick="document.getElementById('formPopup').style.display='block'">Buy Now for ₹299</button>
+  </section>
+
+  <footer>
+    <p>📞 support@cafebiz.in | 📲 <a href="https://www.instagram.com/abhijeetwankhedeofficial?igsh=MXA5YXZpeXk2YWJ5dA%3D%3D&utm_source=qr" target="_blank">Follow us on Instagram</a></p>
+    <p>Created by a Real Café Owner for Real Indian Dreamers</p>
+  </footer>
+
+  <div class="sticky-btn" onclick="document.getElementById('formPopup').style.display='block'">Buy Now – ₹299</div>
+
+  <div id="formPopup">
+    <button class="close-btn" onclick="document.getElementById('formPopup').style.display='none'">X</button>
+    <h3>Fill Your Details</h3>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="text" placeholder="Address" required>
+      <input type="text" placeholder="Profession" required>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
